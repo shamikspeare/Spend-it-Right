@@ -22,7 +22,7 @@ if __name__=='__main__':
         p=f.relative_to(R).as_posix()
         if p.startswith('data/') and p!='data/README.md' or f.suffix in DATA:bad.append(f'{p}: a data file');continue
         if f.name.startswith('.env') and f.name!='.env.example':bad.append(f'{p}: holds keys');continue
-        if f.stat().st_size>BIG:bad.append(f'{p}: larger than {BIG//10**6} MB')
+        if f.stat().st_size>BIG and p!='docs/demo.mp4':bad.append(f'{p}: larger than {BIG//10**6} MB')
         if f==Path(__file__).resolve() or f.name=='package-lock.json':continue
         s=f.read_text(encoding='utf-8',errors='replace');bad+=[f'{p}: {k} ({m.group(0)[:12]}...)' for k,r in RX.items() if (m:=re.search(r,s))]
         if H and (k:=H&set(re.findall(r'[a-z0-9_][a-z0-9_.]{5,}',s.lower()))):bad.append(f'{p}: creator handle ({sorted(k)[0]})')

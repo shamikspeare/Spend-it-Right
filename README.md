@@ -1,10 +1,10 @@
 # Spend It Right
 
+![Spend It Right: know who to back, what to pay and what to expect. The app's dashboard and bill for a ₹10 lakh sunscreen launch](docs/images/cover.png)
+
 **Tell it what you are launching and how much you can spend. It tells you which YouTube creators to back, how much to pay each one and what to expect, and it changes the plan when you disagree.**
 
 Built for the EnCode x Live2.ai challenge "Spend It Right". It covers YouTube creators in India.
-
-![A plan for a sunscreen launch with ₹10 lakh: cost, expected views with a range, and views by creator](docs/images/plan.png)
 
 Three things to know first:
 
@@ -15,19 +15,20 @@ Three things to know first:
 ## Contents
 
 1. [Features](#features)
-2. [How to use it](#how-to-use-it)
-3. [Installation](#installation)
-4. [How it works](#how-it-works)
-5. [The parts and what each one does](#the-parts-and-what-each-one-does)
-6. [How each model works](#how-each-model-works)
-7. [How the models work together](#how-the-models-work-together)
-8. [Where the data comes from](#where-the-data-comes-from)
-9. [How we labelled the data](#how-we-labelled-the-data)
-10. [Test results](#test-results)
-11. [Limits](#limits)
-12. [Folder structure](#folder-structure)
-13. [Reproduce the results](#reproduce-the-results)
-14. [Change or extend it](#change-or-extend-it)
+2. [Live demo](#live-demo)
+3. [How to use it](#how-to-use-it)
+4. [Installation](#installation)
+5. [How it works](#how-it-works)
+6. [The parts and what each one does](#the-parts-and-what-each-one-does)
+7. [How each model works](#how-each-model-works)
+8. [How the models work together](#how-the-models-work-together)
+9. [Where the data comes from](#where-the-data-comes-from)
+10. [How we labelled the data](#how-we-labelled-the-data)
+11. [Test results](#test-results)
+12. [Limits](#limits)
+13. [Folder structure](#folder-structure)
+14. [Reproduce the results](#reproduce-the-results)
+15. [Change or extend it](#change-or-extend-it)
 
 ## Features
 
@@ -51,9 +52,22 @@ Three things to know first:
 - Every forecast has a range that is meant to hold 8 times out of 10.
 - Unusual numbers are shown as something to check, never as an accusation. Half of that creator's money is held back until the check is done.
 
+## Live demo
+
+<div align="center">
+
+<a href="docs/demo.mp4"><img src="docs/images/demo.png" alt="Play the demo video: a men's fragrance campaign with ₹10 lakh" width="800"></a>
+
+**One campaign from first message to approved plan, in 2 minutes.**<br>
+Click the picture to watch, with sound and captions. Prices are simulated.
+
+</div>
+
 ## How to use it
 
 Open http://localhost:3000 and type as you would to a colleague.
+
+![A plan for a sunscreen launch with ₹10 lakh: cost, expected views with a range, and views by creator](docs/images/plan.png)
 
 | Step | What you type or press | What you get |
 |---|---|---|
