@@ -1,6 +1,8 @@
 # Spend It Right
 
-![Spend It Right: know who to back, what to pay and what to expect. The app's dashboard and bill for a ₹10 lakh sunscreen launch](docs/images/cover.png)
+[![Spend It Right: know who to back, what to pay and what to expect. The app's dashboard and bill for a ₹10 lakh sunscreen launch](docs/images/cover.png)](https://spend-it-right-encode.vercel.app/)
+
+<h3 align="center"><a href="https://spend-it-right-encode.vercel.app/">▶ Try the live demo</a></h3>
 
 **Tell it what you are launching and how much you can spend. It tells you which YouTube creators to back, how much to pay each one and what to expect, and it changes the plan when you disagree.**
 
@@ -10,7 +12,7 @@ Three things to know first:
 
 - **The forecasts come from a model we trained** on 3.8 lakh real YouTube videos and tested on later ones. A language model does the talking, but it never picks a creator or writes a number.
 - **All prices are simulated.** They follow published Indian rate guides and are labelled as simulated on the page.
-- **Creators appear only as codes**, such as "Creator 0349". The data behind them is not in this repository, so a fresh clone cannot start the app. See [Installation](#installation).
+- **Creators appear only as codes**, such as "Creator 0349". The data behind them is not in this repository, so a fresh clone cannot start the app by itself. The [live demo](https://spend-it-right-encode.vercel.app/) needs nothing installed.
 
 ## Contents
 
@@ -54,18 +56,35 @@ Three things to know first:
 
 ## Live demo
 
-<div align="center">
+One campaign from first message to approved plan, in 2 minutes. Press play to watch, with sound and captions. Prices are simulated.
 
-<a href="docs/demo.mp4"><img src="docs/images/demo.png" alt="Play the demo video: a men's fragrance campaign with ₹10 lakh" width="800"></a>
+https://github.com/user-attachments/assets/215eb2da-1089-4ea8-abe5-3b5e7da9614c
 
-**One campaign from first message to approved plan, in 2 minutes.**<br>
-Click the picture to watch, with sound and captions. Prices are simulated.
-
-</div>
+Or try it yourself: **[open the live app](https://spend-it-right-encode.vercel.app/)**. The video is also in the repository as [docs/demo.mp4](docs/demo.mp4).
 
 ## How to use it
 
-Open http://localhost:3000 and type as you would to a colleague.
+There are two ways to open it. After that, both work the same.
+
+| | Live app | On your own computer |
+|---|---|---|
+| Best for | Trying it now, and the live presentation | Looking inside or changing it |
+| What you need | A browser | Python, Node.js and the private data folder |
+| Where | **[Open the live app](https://spend-it-right-encode.vercel.app/)** | http://localhost:3000, once it is running |
+
+### Run it on your own computer
+
+1. Install Python 3.12 or newer and Node.js 22 or newer.
+2. Get the code: `git clone https://github.com/shamikspeare/Spend-it-Right.git`, then `cd Spend-it-Right`.
+3. Put the `data/private` folder in place. **It is not in this repository**, because it holds real channels and stored YouTube statistics. Without it the app cannot start, so use the live app if you do not have it.
+4. Optional: copy `.env.example` to `.env` and add your Groq key, to switch the language model on.
+5. Run `npm start` (Linux), then open http://localhost:3000.
+
+[Installation](#installation) has the steps for Mac and Windows, and what to do when something goes wrong.
+
+### Your first plan
+
+Type as you would to a colleague.
 
 ![A plan for a sunscreen launch with ₹10 lakh: cost, expected views with a range, and views by creator](docs/images/plan.png)
 
@@ -113,8 +132,8 @@ data/private/live/
 ### Linux
 
 ```bash
-git clone <this repository>
-cd spend-it-right
+git clone https://github.com/shamikspeare/Spend-it-Right.git
+cd Spend-it-Right
 # put data/private in place
 npm start
 ```
@@ -469,7 +488,7 @@ Full tables and the ideas we dropped are in [`docs/notes`](docs/notes).
 - **Numbers bought in step get past the Auditor.** No real fakes among large Indian creators were available to test on.
 - **Some settings are our judgement:** the factors 0.7, 0.8 and 0.9, the 40% limit and the list of related topics.
 - **It is a snapshot.** Plans are made as of 28 December 2026 and do not refresh by themselves.
-- **It runs on one computer.** It is not hosted, has no login, and works out one plan at a time. The free Groq plan allows about two plan messages a minute.
+- **It is hosted for a demo, not for heavy use.** The page runs on Vercel and the backend on Railway. There are no user accounts, and it works out one plan at a time. The free Groq plan allows about two plan messages a minute.
 
 ## Folder structure
 
@@ -478,6 +497,8 @@ spend-it-right/
 ├── README.md
 ├── start.sh                    starts everything (npm start runs this)
 ├── .env.example                settings and keys to fill in
+├── Dockerfile                  builds the hosted backend
+├── deploy/                     starts the hosted backend, sends it the data
 ├── backend/
 │   ├── requirements.txt
 │   ├── app/
@@ -511,11 +532,11 @@ spend-it-right/
 │   ├── campaign_auditor/       checks, detector, comments, engagement
 │   ├── pricing/                building the simulated prices
 │   └── evaluation/             the tests in this README
-├── docs/                       system design, API, topic list, notes and test tables
-└── data/                       README only in git. The data stays on our computer
+├── docs/                       system design, API, hosting, topic list, notes and test tables
+└── data/                       README only in git. The data goes straight to the hosted backend
 ```
 
-More detail: [system design](docs/system_design.md), [web service](docs/api.md), [topic list](docs/category_list.md), [training](ml/README.md), [data](data/README.md), [models](models/README.md).
+More detail: [system design](docs/system_design.md), [web service](docs/api.md), [hosting](docs/hosting.md), [topic list](docs/category_list.md), [training](ml/README.md), [data](data/README.md), [models](models/README.md).
 
 ## Reproduce the results
 
