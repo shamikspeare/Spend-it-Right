@@ -1,0 +1,17 @@
+# Data: real creators, stored YouTube statistics, saved chats. Never push these.
+# data/public hides names, but YouTube's rules also restrict sharing its statistics, so it stays here too.
+data/*
+!data/README.md
+# keys
+.env
+.env.*
+!.env.example
+# Python, Node and system leftovers
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.next/
+*.tsbuildinfo
+.DS_Store

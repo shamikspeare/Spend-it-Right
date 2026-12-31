@@ -1,0 +1,425 @@
+{
+ "note": "SIMULATED prices from published guides; no real quotes",
+ "rupees_per_view": {
+  "long": [
+   0.5,
+   0.7,
+   1.2
+  ],
+  "youtube_short": [
+   0.2,
+   0.3,
+   0.4
+  ]
+ },
+ "smallest_fee": {
+  "long": 8000,
+  "youtube_short": 5000
+ },
+ "niche_factor": {
+  "Beauty and fashion": 1.374,
+  "Education and science": 1.232,
+  "Entertainment and comedy": 0.643,
+  "Finance and business": 1.893,
+  "Food": 1.055,
+  "Gaming": 0.806,
+  "Health and fitness": 1.097,
+  "Lifestyle and vlogs": 0.964,
+  "Tech": 1.464,
+  "Travel": 0.984
+ },
+ "size_factor": [
+  [
+   20000,
+   1.6818181818181819
+  ],
+  [
+   87000,
+   1
+  ],
+  [
+   275000,
+   0.7272727272727273
+  ],
+  [
+   850000,
+   0.6363636363636364
+  ]
+ ],
+ "video_types": {
+  "short_mention": [
+   0.5,
+   0.7,
+   0.8
+  ],
+  "segment": [
+   1,
+   1,
+   1
+  ],
+  "full_video": [
+   1.33,
+   2,
+   2
+  ],
+  "youtube_short": [
+   1,
+   1,
+   1
+  ]
+ },
+ "seasons": {
+  "Normal weeks": {},
+  "Diwali": {
+   "Beauty and fashion": [
+    0.15,
+    0.25,
+    0.4
+   ],
+   "Education and science": [
+    0.15,
+    0.25,
+    0.4
+   ],
+   "Entertainment and comedy": [
+    0.15,
+    0.25,
+    0.4
+   ],
+   "Finance and business": [
+    0.15,
+    0.25,
+    0.4
+   ],
+   "Food": [
+    0.15,
+    0.25,
+    0.4
+   ],
+   "Gaming": [
+    0.3,
+    0.4,
+    0.6
+   ],
+   "Health and fitness": [
+    0.15,
+    0.25,
+    0.4
+   ],
+   "Lifestyle and vlogs": [
+    0.15,
+    0.25,
+    0.4
+   ],
+   "Tech": [
+    0.15,
+    0.25,
+    0.4
+   ],
+   "Travel": [
+    0.15,
+    0.25,
+    0.4
+   ]
+  },
+  "Navratri and Durga Puja": {
+   "Beauty and fashion": [
+    0.05,
+    0.15,
+    0.2
+   ],
+   "Food": [
+    0.05,
+    0.15,
+    0.2
+   ],
+   "Lifestyle and vlogs": [
+    0.05,
+    0.15,
+    0.2
+   ]
+  },
+  "Raksha Bandhan": {
+   "Beauty and fashion": [
+    0.05,
+    0.1,
+    0.15
+   ],
+   "Food": [
+    0.05,
+    0.1,
+    0.15
+   ],
+   "Lifestyle and vlogs": [
+    0.05,
+    0.1,
+    0.15
+   ]
+  },
+  "Holi": {
+   "Beauty and fashion": [
+    0.05,
+    0.1,
+    0.15
+   ],
+   "Food": [
+    0.05,
+    0.1,
+    0.15
+   ],
+   "Lifestyle and vlogs": [
+    0.05,
+    0.1,
+    0.15
+   ]
+  },
+  "Eid, Onam, Ganesh Chaturthi, Pongal": {
+   "Beauty and fashion": [
+    0,
+    0.05,
+    0.15
+   ],
+   "Food": [
+    0,
+    0.05,
+    0.15
+   ],
+   "Lifestyle and vlogs": [
+    0,
+    0.05,
+    0.15
+   ]
+  },
+  "Christmas": {
+   "Beauty and fashion": [
+    0.05,
+    0.1,
+    0.2
+   ],
+   "Food": [
+    0.05,
+    0.1,
+    0.2
+   ],
+   "Lifestyle and vlogs": [
+    0.05,
+    0.1,
+    0.2
+   ],
+   "Travel": [
+    0.05,
+    0.1,
+    0.2
+   ]
+  },
+  "New Year": {
+   "Health and fitness": [
+    0.05,
+    0.1,
+    0.2
+   ],
+   "Travel": [
+    0.05,
+    0.1,
+    0.2
+   ],
+   "Finance and business": [
+    0.05,
+    0.1,
+    0.2
+   ],
+   "Gaming": [
+    0.3,
+    0.4,
+    0.6
+   ]
+  },
+  "Valentine's Day": {
+   "Beauty and fashion": [
+    0,
+    0.1,
+    0.15
+   ],
+   "Lifestyle and vlogs": [
+    0,
+    0.1,
+    0.15
+   ]
+  },
+  "Wedding season": {
+   "Beauty and fashion": [
+    0.05,
+    0.1,
+    0.15
+   ],
+   "Lifestyle and vlogs": [
+    0.05,
+    0.1,
+    0.15
+   ]
+  },
+  "IPL": {
+   "Beauty and fashion": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Education and science": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Entertainment and comedy": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Finance and business": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Food": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Gaming": [
+    0.3,
+    0.4,
+    0.6
+   ],
+   "Health and fitness": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Lifestyle and vlogs": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Tech": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Travel": [
+    0,
+    0.05,
+    0.1
+   ]
+  },
+  "Republic Day sales": {
+   "Tech": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Beauty and fashion": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Lifestyle and vlogs": [
+    0,
+    0.05,
+    0.1
+   ]
+  },
+  "Independence Day sales": {
+   "Tech": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Beauty and fashion": [
+    0,
+    0.05,
+    0.1
+   ],
+   "Lifestyle and vlogs": [
+    0,
+    0.05,
+    0.1
+   ]
+  },
+  "Tax season": {
+   "Finance and business": [
+    0,
+    0,
+    0.1
+   ]
+  },
+  "Exam and admission season": {
+   "Education and science": [
+    0,
+    0,
+    0.1
+   ]
+  }
+ },
+ "extras": {
+  "No rival brands for 30 days": [
+   0.25,
+   0.4,
+   0.6
+  ],
+  "No rival brands for 90 days": [
+   0.2,
+   0.8,
+   1.5
+  ],
+  "Using the video in your own ads, 30 days": [
+   0.2,
+   0.35,
+   0.5
+  ],
+  "Rush delivery": [
+   0.15,
+   0.25,
+   0.35
+  ],
+  "Agency or manager fee": [
+   0.15,
+   0.2,
+   0.25
+  ]
+ },
+ "fame": {
+  "tiers": [
+   "S+"
+  ],
+  "extra": [
+   0.1,
+   0.5
+  ],
+  "subscribers": [
+   5000000.0,
+   50000000.0
+  ],
+  "instagram": [
+   1000000.0,
+   50000000.0
+  ],
+  "instagram_points": 20
+ },
+ "instagram_addon": {
+  "tiers": [
+   "S+",
+   "S",
+   "A"
+  ],
+  "view_share": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "rupees_per_view": [
+   0.2,
+   0.4,
+   0.6
+  ],
+  "smallest_fee": 2500
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "spend-it-right-app",
+  "private": true,
+  "scripts": {
+    "start": "bash start.sh"
+  }
+}
